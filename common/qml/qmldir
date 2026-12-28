@@ -1,0 +1,3 @@
+module org.glacier.transferengine
+plugin glaciertransferengineplugin
+ShareSheet 1.0 ShareSheet.qml
